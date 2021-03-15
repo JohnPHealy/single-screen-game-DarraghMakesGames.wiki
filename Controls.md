@@ -1,6 +1,6 @@
 Sooie is configured to work with full controller support.
 
-KB:
+Keyboard:
 
 * Walk: A-D
 * Jump: Space
