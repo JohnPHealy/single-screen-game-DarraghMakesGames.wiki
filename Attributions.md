@@ -1,6 +1,6 @@
-Art Tileset - "Cavernas" by Adam Saltman (Public Domain) https://adamatomic.itch.io/cavernas
+Environment Tilesets - "Cavernas" by Adam Saltman (Public Domain) https://adamatomic.itch.io/cavernas
 
-Character Assets - "Kings and Pigs" by Pixel Frog (CC0) https://pixelfrog-assets.itch.io/kings-and-pigs
+Character Assets & Door - "Kings and Pigs" by Pixel Frog (CC0) https://pixelfrog-assets.itch.io/kings-and-pigs
 
 Lever Asset - "Lever right 1" by 2cea2 on pixelartmaker http://pixelartmaker.com/art/d4d9abca7a53d54
 
